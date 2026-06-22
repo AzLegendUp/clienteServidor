@@ -1,7 +1,6 @@
 # Aplicación Cliente-Servidor con Go, PostgreSQL y Docker
 
-Este proyecto es una aplicación sencilla de tareas.
-
+GESTIÓN DE TAREAS
 ## Tecnologías
 
 - Frontend: HTML, CSS y JavaScript
